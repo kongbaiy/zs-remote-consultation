@@ -1,0 +1,24 @@
+{
+  "name": "remote-consultation",
+  "type": "module",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "postinstall": "git config core.hooksPath ../../.husky/_ &&  git config core.excludesfile ../../.gitignore"
+  },
+  "dependencies": {
+    "@wangeditor/editor-for-vue": "5.1.12",
+    "html2canvas": "^1.4.1",
+    "jspdf": "^3.0.3"
+  },
+  "devDependencies": {
+    "@iconify-json/ep": "^1.1.16"
+  },
+  "lint-staged": {
+    "*.{vue,js,ts,jsx,tsx,json,md}": "eslint --fix",
+    "*.{vue,css,scss}": "stylelint --fix"
+  }
+}

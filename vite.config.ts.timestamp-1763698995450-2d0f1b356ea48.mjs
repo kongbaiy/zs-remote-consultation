@@ -1,0 +1,13 @@
+// vite.config.ts
+import defineAppConfig from "file:///D:/project/core/config/vite/dist/index.mjs";
+var vite_config_default = defineAppConfig({
+  envDirAuto: true
+  // base(mode) {
+  //     if (mode === 'production') return `operations`
+  //     return ''
+  // },
+});
+export {
+  vite_config_default as default
+};
+//# sourceMappingURL=data:application/json;base64,ewogICJ2ZXJzaW9uIjogMywKICAic291cmNlcyI6IFsidml0ZS5jb25maWcudHMiXSwKICAic291cmNlc0NvbnRlbnQiOiBbImNvbnN0IF9fdml0ZV9pbmplY3RlZF9vcmlnaW5hbF9kaXJuYW1lID0gXCJEOlxcXFxwcm9qZWN0XFxcXGNvcmVcXFxcYXBwc1xcXFxyZW1vdGUtY29uc3VsdGF0aW9uXCI7Y29uc3QgX192aXRlX2luamVjdGVkX29yaWdpbmFsX2ZpbGVuYW1lID0gXCJEOlxcXFxwcm9qZWN0XFxcXGNvcmVcXFxcYXBwc1xcXFxyZW1vdGUtY29uc3VsdGF0aW9uXFxcXHZpdGUuY29uZmlnLnRzXCI7Y29uc3QgX192aXRlX2luamVjdGVkX29yaWdpbmFsX2ltcG9ydF9tZXRhX3VybCA9IFwiZmlsZTovLy9EOi9wcm9qZWN0L2NvcmUvYXBwcy9yZW1vdGUtY29uc3VsdGF0aW9uL3ZpdGUuY29uZmlnLnRzXCI7aW1wb3J0IGRlZmluZUFwcENvbmZpZyBmcm9tICdAY29uZmlnL3ZpdGUnXG5cbmV4cG9ydCBkZWZhdWx0IGRlZmluZUFwcENvbmZpZyh7XG4gICAgZW52RGlyQXV0bzogdHJ1ZSxcbiAgICAvLyBiYXNlKG1vZGUpIHtcbiAgICAvLyAgICAgaWYgKG1vZGUgPT09ICdwcm9kdWN0aW9uJykgcmV0dXJuIGBvcGVyYXRpb25zYFxuICAgIC8vICAgICByZXR1cm4gJydcbiAgICAvLyB9LFxufSlcbiJdLAogICJtYXBwaW5ncyI6ICI7QUFBb1QsT0FBTyxxQkFBcUI7QUFFaFYsSUFBTyxzQkFBUSxnQkFBZ0I7QUFBQSxFQUMzQixZQUFZO0FBQUE7QUFBQTtBQUFBO0FBQUE7QUFLaEIsQ0FBQzsiLAogICJuYW1lcyI6IFtdCn0K
